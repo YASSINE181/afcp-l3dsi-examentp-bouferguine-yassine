@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "code": "3017620422003",
+      "designation": "Cahier A4",
+      "quantite": 0
+    },
+    {
+      "id": "2",
+      "code": "3017620422010",
+      "designation": "Stylo à bille bleu",
+      "quantite": 15
+    },
+    {
+      "id": "3",
+      "code": "3017620422027",
+      "designation": "Règle 30cm",
+      "quantite": 8
+    }
+  ]
+}
